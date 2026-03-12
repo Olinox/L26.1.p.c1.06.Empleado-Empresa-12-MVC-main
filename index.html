@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa - MVC</title>
+</head>
+<body>
+    <script type="module">
+        import Cl_cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+        new Cl_cEmpresa();
+    </script>
+
+    <section id="body">
+        <h2>Gestión de Empresa</h2>
+        <button type="button" id="body_btNuevoEmpleado">Nuevo Empleado</button>
+        <hr>
+        <div>
+            Cantidad de hombres: <span id="body_lblHombres">0</span>
+        </div>
+        <div>
+            Porcentaje de mujeres: <span id="body_lblPorcentajeMujeres">0%</span>
+        </div>
+    </section>
+
+    <section id="empleado" hidden>
+        <h3>Datos del Empleado</h3>
+        <div>
+            <label>Nombre: 
+                <input type="text" id="empleado_inNombre">
+            </label>
+        </div>
+        <br>
+        <div>
+            <label>Sexo (M/F): 
+                <input type="text" id="empleado_inSexo" maxlength="1">
+            </label>
+        </div>
+        <br>
+        <div>
+            <button id="empleado_btCancelar">Cancelar</button>
+            <button id="empleado_btAceptar">Aceptar</button>
+        </div>
+    </section>
+</body>
+</html>
